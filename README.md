@@ -34,7 +34,7 @@ I focus on clear design, mobile first layouts, honest product claims, tested flo
 | Xubeon Testnet Demo | Testnet trading interface with market presentation, trade confirmation, PnL sharing and wallet safety guidance | [Live demo](https://jubayer340.github.io/xubeon-testnet-demo/) · [Repository](https://github.com/Jubayer340/xubeon-testnet-demo) |
 | CoinStats Wallet Tracker | Multi wallet tracker built with the CoinStats API | [Repository](https://github.com/Jubayer340/coinstats-wallet-tracker) |
 | Stellar Orbit PayLink | Crypto payment link experience built for Stellar Hacks | [Repository](https://github.com/Jubayer340/stellar-orbit-paylink) |
-| Tari Tip Page | Tipping page built for the Tari Holiday Builder Contest | [Repository](https://github.com/Jubayer340/tari-tip-page) |
+| PrizePilot Waitlist | Waitlist landing page for PrizePilot early access signup for a crypto prize draw platform | [Live demo](https://jubayer340.github.io/prizepilot-waitlist/) · [Repository](https://github.com/Jubayer340/prizepilot-waitlist) |
 
 ## What I Can Build
 
